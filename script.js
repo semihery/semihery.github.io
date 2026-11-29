@@ -5,29 +5,16 @@ document.addEventListener('DOMContentLoaded', function () {
         en: {
             pageTitle: 'Semih Eryücel | Electrical & Electronics Engineering',
             skip: 'Skip to main content',
-            'lang.label': 'Language',
             'nav.home': 'Home',
             'nav.about': 'About',
             'nav.education': 'Education',
             'nav.contact': 'Contact',
-            'cta.about': 'About Me',
-            'cta.contact': 'Contact Me',
             'hero.rolePrefix': 'Electrical & Electronics Engineering Student at ',
             'hero.school': 'Ege University',
             'hero.roleSuffix': '',
-            'about.heading': 'About Me',
-            'about.lead': 'I am Semih Eryücel, an Electrical & Electronics Engineering student at Ege University. My academic journey at Ege University began in 2024.',
-            'about.body1': 'I have a strong passion for technology and innovation, and I am constantly seeking to expand my knowledge and skills in the fields of electrical and electronics engineering as well as ',
-            'about.em1': 'software development',
-            'about.body2': '. I am particularly interested in ',
-            'about.em2': 'embedded systems and robotics',
-            'about.body3': '. In my free time, I enjoy working on personal projects that challenge my problem-solving abilities. I am excited about the future and the opportunities that lie ahead in my career as an engineer.',
-            'fact.universityLabel': 'University',
-            'fact.universityValue': 'Ege University',
-            'fact.departmentLabel': 'Department',
-            'fact.departmentValue': 'Electrical & Electronics Engineering',
-            'fact.interestsLabel': 'Interests',
-            'fact.interestsValue': 'Embedded Systems, Robotics, Software Development',
+            'about.heading': 'About',
+            'about.lead': "Hi, I'm Semih. I have been studying Electrical & Electronics Engineering at Ege University since 2024.",
+            'about.body': "I'm interested in embedded systems, hardware, and software development. So far, I have worked with STM32, C, and VHDL, and spent some time designing PCBs in KiCad. In my free time, I work on small personal projects to get more hands-on experience in these areas.",
             'edu.heading': 'Education',
             'edu.ege.years': '2024 - Present',
             'edu.ege.school': 'Ege University',
@@ -35,46 +22,32 @@ document.addEventListener('DOMContentLoaded', function () {
             'edu.ege.location': 'Bornova, İzmir',
             'edu.hs.school': 'Bilal Güngör Science High School',
             'edu.hs.location': 'Nallıhan, Ankara',
-            'contact.heading': 'Contact Me',
-            'contact.note': 'Feel free to send a message regarding engineering projects, embedded systems, robotics, or collaboration.',
+            'contact.heading': 'Contact',
             'contact.nameLabel': 'Name',
             'contact.namePlaceholder': 'Your name',
             'contact.emailLabel': 'Email',
-            'contact.emailPlaceholder': 'you@example.com',
+            'contact.emailPlaceholder': 'email@example.com',
             'contact.messageLabel': 'Message',
-            'contact.messagePlaceholder': 'Write your message...',
-            'contact.submit': 'Send Message',
+            'contact.messagePlaceholder': 'Your message',
+            'contact.submit': 'Send',
             'contact.sending': 'Sending...',
-            'contact.success': 'Thank you—your message has been sent.',
-            'contact.fail': 'Unable to deliver message right now. Please try again shortly.',
-            'contact.networkError': 'Network error while sending your message. Please try again.'
+            'contact.success': 'Message sent, thanks.',
+            'contact.fail': 'Could not send the message right now. Please try again later.',
+            'contact.networkError': 'Connection error. Please try again.'
         },
         tr: {
             pageTitle: 'Semih Eryücel | Elektrik-Elektronik Mühendisliği',
             skip: 'Ana içeriğe geç',
-            'lang.label': 'Dil',
             'nav.home': 'Ana Sayfa',
             'nav.about': 'Hakkımda',
             'nav.education': 'Eğitim',
             'nav.contact': 'İletişim',
-            'cta.about': 'Hakkımda',
-            'cta.contact': 'İletişime Geç',
             'hero.rolePrefix': '',
             'hero.school': 'Ege Üniversitesi',
             'hero.roleSuffix': ' Elektrik-Elektronik Mühendisliği Öğrencisi',
             'about.heading': 'Hakkımda',
-            'about.lead': 'Ben Semih Eryücel, Ege Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Ege Üniversitesi’ndeki akademik yolculuğum 2024 yılında başladı.',
-            'about.body1': 'Teknoloji ve yeniliğe karşı güçlü bir tutkum var; elektrik ve elektronik mühendisliğinin yanı sıra ',
-            'about.em1': 'yazılım geliştirme',
-            'about.body2': ' alanındaki bilgi ve becerilerimi sürekli geliştirmeye çalışıyorum. Özellikle ',
-            'about.em2': 'gömülü sistemler ve robotik',
-            'about.body3': ' konularına ilgi duyuyorum. Boş zamanlarımda problem çözme becerilerimi sınayan kişisel projeler üzerinde çalışmaktan keyif alıyorum. Bir mühendis olarak beni bekleyen fırsatlar ve gelecek için heyecanlıyım.',
-            'fact.universityLabel': 'Üniversite',
-            'fact.universityValue': 'Ege Üniversitesi',
-            'fact.departmentLabel': 'Bölüm',
-            'fact.departmentValue': 'Elektrik-Elektronik Mühendisliği',
-            'fact.interestsLabel': 'İlgi Alanları',
-            'fact.interestsValue': 'Gömülü Sistemler, Robotik, Yazılım Geliştirme',
+            'about.lead': 'Merhaba, ben Semih. 2024 yılından beri Ege Üniversitesi Elektrik-Elektronik Mühendisliği bölümünde okuyorum.',
+            'about.body': 'Gömülü sistemler, donanım ve yazılım tarafıyla ilgileniyorum. Şimdiye kadar STM32, C ve VHDL ile çalıştım; ayrıca KiCad kullanarak PCB tasarımı üzerine uğraştım. Zaman buldukça kendi küçük projelerimi geliştirip bu alanlarda pratik yapıyorum.',
             'edu.heading': 'Eğitim',
             'edu.ege.years': '2024 - Devam Ediyor',
             'edu.ege.school': 'Ege Üniversitesi',
@@ -83,18 +56,17 @@ document.addEventListener('DOMContentLoaded', function () {
             'edu.hs.school': 'Bilal Güngör Fen Lisesi',
             'edu.hs.location': 'Nallıhan, Ankara',
             'contact.heading': 'İletişim',
-            'contact.note': 'Mühendislik projeleri, gömülü sistemler, robotik veya iş birliği konularında mesaj gönderebilirsiniz.',
             'contact.nameLabel': 'Ad Soyad',
             'contact.namePlaceholder': 'Adınız',
             'contact.emailLabel': 'E-posta',
             'contact.emailPlaceholder': 'ornek@eposta.com',
             'contact.messageLabel': 'Mesaj',
-            'contact.messagePlaceholder': 'Mesajınızı yazın...',
-            'contact.submit': 'Mesaj Gönder',
+            'contact.messagePlaceholder': 'Mesajınız',
+            'contact.submit': 'Gönder',
             'contact.sending': 'Gönderiliyor...',
-            'contact.success': 'Teşekkürler, mesajınız gönderildi.',
-            'contact.fail': 'Mesaj şu anda gönderilemedi. Lütfen daha sonra tekrar deneyin.',
-            'contact.networkError': 'Mesaj gönderilirken ağ hatası oluştu. Lütfen tekrar deneyin.'
+            'contact.success': 'Mesajınız gönderildi, teşekkürler.',
+            'contact.fail': 'Mesaj şu an gönderilemedi. Lütfen daha sonra tekrar deneyin.',
+            'contact.networkError': 'Bağlantı hatası oluştu. Lütfen tekrar deneyin.'
         }
     };
 
@@ -116,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const submitBtn = document.getElementById('submit-btn');
     const formStatus = document.getElementById('form-status');
     const gradeLabelEl = document.getElementById('ege-grade-label');
-    const langButtons = Array.from(document.querySelectorAll('.lang-btn'));
+    const langToggle = document.getElementById('lang-toggle');
 
     function updateDynamicUniversityGrade() {
         if (!gradeLabelEl || !logic) return;
@@ -141,11 +113,14 @@ document.addEventListener('DOMContentLoaded', function () {
         if (emailInput) emailInput.placeholder = dict['contact.emailPlaceholder'];
         if (messageInput) messageInput.placeholder = dict['contact.messagePlaceholder'];
 
-        langButtons.forEach(function (btn) {
-            const active = btn.getAttribute('data-lang') === currentLang;
-            btn.classList.toggle('is-active', active);
-            btn.setAttribute('aria-pressed', String(active));
-        });
+        if (langToggle) {
+            const nextLang = currentLang === 'tr' ? 'en' : 'tr';
+            langToggle.textContent = nextLang.toUpperCase();
+            langToggle.setAttribute(
+                'aria-label',
+                nextLang === 'tr' ? 'Türkçe sürüme geç' : 'Switch to English'
+            );
+        }
 
         updateDynamicUniversityGrade();
 
@@ -171,27 +146,19 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    langButtons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-            const targetLang = btn.getAttribute('data-lang');
-            if (targetLang && targetLang !== currentLang) {
-                applyLanguage(targetLang);
-            }
+    if (langToggle) {
+        langToggle.addEventListener('click', function () {
+            applyLanguage(currentLang === 'tr' ? 'en' : 'tr');
         });
-    });
+    }
 
     applyLanguage(currentLang);
 
-    // 1. Header Scroll Shadow & Active Section Tracking
-    const siteHeader = document.getElementById('site-header');
+    // 1. Active Section Tracking
     const navLinks = Array.from(document.querySelectorAll('.nav-link'));
     const trackedSections = Array.from(document.querySelectorAll('main section[id]'));
 
     function updateScrollState() {
-        if (siteHeader) {
-            siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
-        }
-
         if (logic && trackedSections.length > 0) {
             const offsets = trackedSections.map(function (section) {
                 return { id: section.id, offsetTop: section.offsetTop };
@@ -217,7 +184,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // 2. Accessible Mobile Drawer
     const menuToggle = document.querySelector('.menu-toggle');
     const mobileDrawer = document.getElementById('mobile-drawer');
-    const mobileDrawerLinks = document.querySelectorAll('.mobile-nav-link, .mobile-drawer-cta');
+    const mobileDrawerLinks = document.querySelectorAll('.mobile-nav-link');
 
     function setDrawerOpen(open) {
         if (!menuToggle || !mobileDrawer) return;
